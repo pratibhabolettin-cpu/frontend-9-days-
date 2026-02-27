@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         .redcar{
+            animation: redcarddesign 5s ease-in-out infinite alternate;
+        }
+        @keyframes redcarddesign{
+            0%{
+                transform: translate(0%);
+            }
+            100%{
+                transform: translate(300%,0%);
+            }
+
+        }
+        /*down*/
+        .downcar{
+            animation: downcarddesign 5s ease-in-out infinite alternate;
+        }
+        @keyframes downcardesign{
+            0%{
+                transform: translate(0%);
+            }
+            100%{
+                transform: translate(300%,70%);
+            }
+        }
+        /*//jump*/
+        .jumpcar{
+            animation: jumpcardesign 5s ease-in-out infinite alternate;
+        }
+        @keyframes jumpcardesign{
+            0%{
+                transform: translate(0%)
+            }
+            100%{
+                transform: translate(300%,-70%)
+            }
+        }
+    </style>
+       
+      
+        
+<body>
+    </script>
+    <img id="carid" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSco056qU3me68wdHYOuv1a5jKaMFMCO-bodw&s" style="height: 20vh;width: 20ww;"class="redcar">
+
+    <div>
+        <button onclick="jump()">jump</button>
+        <button onclick="normal()">normal</button>
+        <button onclick="down()">down</button>
+    </div>
+    <script>
+        let carimgelement=document.getElementById("carid");
+        function jump(){
+            carimgelement.classList.remove("redcar")
+            carimgelement.classList.remove("downcar")
+            carimgelement.classList.add("jumpcar")
+        }
+        function normal(){
+             carimgelement.classList.add("redcar")
+            carimgelement.classList.remove("downcar")
+            carimgelement.classList.remove("jumpcar")
+
+        }
+        function down(){
+            carimgelement.classList.remove("redcar")
+            carimgelement.classList.add("downcar")
+            carimgelement.classList.remove("jumpcar")    
+        }
+    </script>
+        
+</body>
+</html>

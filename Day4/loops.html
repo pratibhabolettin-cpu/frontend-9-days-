@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"></head>
+<body> <script>
+// for (initialization , condition , incre/decre){
+//   //Boc
+// } 
+
+//find leng syntx is var.length 
+ 
+
+ // 1. program
+let names = ["ram","chethana","shama","chethanaa","lakshimi","Rakshita","bhoomi"]
+for(let i =0 ; i<names.length ; i++){  
+ console.log(names[i]);
+}
+
+
+// for (let varname of array/string){
+
+// }
+
+//2.program
+
+for (let item of "hi"){
+  console.log(item);
+}
+
+
+// let obj ={
+//   key:value,
+//   key:value 
+// }
+
+//3.program
+let obj ={
+  name:"Radha",
+  location:"gadaga",
+  marks :[90,80,50,60] ,
+  collegedetails :{
+    puc:"kle clg",
+    primary:"hosur public school" ,
+    marks:{
+      maths:90,
+      phy:100
+    }
+  } 
+} 
+
+console.log(obj["marks"][1]) ;
+console.log(obj["collegedetails"]["marks"]["physics"] )
+
+
+
+//4. program
+for (let key in obj){
+  console.log(obj[key]);
+} 
+
+
+
+</script>
+    
+</body>
+</html>

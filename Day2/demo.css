@@ -1,0 +1,17 @@
+.main-heading {
+  color: lab(47.31% 56.05 33.1);
+  background-color: rgb(81, 159, 242);
+  text-align: center;
+  padding-top: 10px;
+  border-top-right-radius: 20;
+
+  margin-top: 20px;
+}
+.button {
+  text-align: left;
+  color: rgb(215, 217, 225);
+  padding: 15px;
+  border-radius: 50px;
+  background-color: rgb(220, 19, 116);
+  width: 10;
+}

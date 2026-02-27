@@ -1,0 +1,21 @@
+.heading{
+color:rgb(234, 241, 248);
+background-color: rgb(15, 150, 228);
+text-align: center;
+padding: 20px;
+border-radius:  50px;
+margin: 30px;
+border-bottom-right-radius: 50;
+border:10px dotted rgb(248, 244, 244);
+}
+
+.headline{
+    color:rgb(234, 241, 248);
+background-color: rgb(96, 224, 180);
+text-align: center;
+padding: 20px;
+border-radius:  50px;
+margin: 30px;
+border-bottom-right-radius: 50;
+border:10px dotted rgb(248, 244, 244);
+}
